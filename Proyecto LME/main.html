@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Aves Legendarias de Kanto</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="CSS/style.css">
+
+</head>
+<body>
+
+<div class="header">
+<h1>Las Aves Legendarias de Kanto</h1>
+<p>Lore de Articuno, Zapdos y Moltres</p>
+</div>
+
+<!-- CONTENEDOR -->
+<div class="container mt-4">
+
+<h2 class="text-center mb-4">Las tres aves legendarias</h2>
+
+<!-- REJILLA BOOTSTRAP -->
+<div class="row g-4">
+
+<div class="col-md-4 col-sm-12">
+<div class="card shadow">
+<img src="Imagenes/Articuno.png" class="card-img-top img-fluid">
+<div class="card-body">
+<h4 class="card-title text-primary">Articuno</h4>
+<p>
+Articuno es el ave legendaria del hielo. Se dice que aparece en regiones frías
+y que puede congelar el aire a su alrededor con el simple movimiento de sus alas.
+En el lore de Kanto, vive en las Islas Espuma y controla el poder del hielo.
+</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 col-sm-12">
+<div class="card shadow">
+<img src="Imagenes/Zapdos.png" class="card-img-top img-fluid">
+<div class="card-body">
+<h4 class="card-title text-warning">Zapdos</h4>
+<p>
+Zapdos es el ave legendaria del trueno. Se alimenta de electricidad
+y vive entre tormentas eléctricas. En la región de Kanto se encuentra
+en la Central Eléctrica abandonada, donde su energía puede provocar
+poderosas tormentas.
+</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 col-sm-12">
+<div class="card shadow">
+<img src="Imagenes/Moltres.jpg" class="card-img-top img-fluid">
+<div class="card-body">
+<h4 class="card-title text-danger">Moltres</h4>
+<p>
+Moltres es el ave legendaria del fuego. Su cuerpo arde con llamas intensas
+y se dice que renace de sus propias cenizas cuando resulta herido.
+En Kanto suele aparecer en el Monte Ascuas o en volcanes activos.
+</p>
+</div>
+</div>
+</div>
+
+</div>
+
+<hr class="my-5">
+
+<h2 class="text-center mb-3">Tabla de información</h2>
+
+<!-- TABLA RESPONSIVE -->
+<div class="table-responsive">
+
+<table class="table table-bordered table-striped text-center">
+
+<thead class="table-dark">
+<tr>
+<th>Pokémon</th>
+<th>Tipo</th>
+<th>Hábitat en Kanto</th>
+<th>Poder Principal</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Articuno</td>
+<td>Hielo / Volador</td>
+<td>Islas Espuma</td>
+<td>Control del hielo</td>
+</tr>
+
+<tr>
+<td>Zapdos</td>
+<td>Eléctrico / Volador</td>
+<td>Central Eléctrica</td>
+<td>Tormentas eléctricas</td>
+</tr>
+
+<tr>
+<td>Moltres</td>
+<td>Fuego / Volador</td>
+<td>Monte Ascuas</td>
+<td>Llamas legendarias</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<hr class="my-5">
+
+<h2 class="text-center mb-4">Formulario para entrenadores</h2>
+
+<!-- FORMULARIO RESPONSIVE -->
+<form>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Nombre del Entrenador</label>
+<input type="text" class="form-control" placeholder="Ash, Red, etc">
+</div>
+
+<div class="col-md-6 mb-3">
+<label class="form-label">Región</label>
+<input type="text" class="form-control" placeholder="Kanto, Johto, etc">
+</div>
+
+</div>
+
+<div class="mb-3">
+<label class="form-label">Ave legendaria favorita</label>
+<select class="form-select">
+<option>Articuno</option>
+<option>Zapdos</option>
+<option>Moltres</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Comentario</label>
+<textarea class="form-control" rows="3"></textarea>
+</div>
+
+<button class="btn btn-danger">Enviar</button>
+
+</form>
+
+</div>
+
+<!-- CONTAINER FLUID -->
+<div class="container-fluid bg-dark text-white text-center mt-5 p-3">
+<p>Proyecto Web Bootstrap - Pokémon Lore</p>
+</div>
+
+</body>
+</html>
